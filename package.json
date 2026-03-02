@@ -1,0 +1,19 @@
+{
+  "name": "@amplifier/core",
+  "version": "0.0.1",
+  "description": "TypeScript SDK for amplifier-core — mirrors the Rust/Python kernel API",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "lint": "tsc --noEmit"
+  },
+  "keywords": ["amplifier", "ai", "agent", "llm", "sdk"],
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  }
+}
